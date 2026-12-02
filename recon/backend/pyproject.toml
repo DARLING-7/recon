@@ -1,0 +1,13 @@
+[project]
+name = "recon"
+version = "0.1.0"
+description = "Recon: a harness that keeps AI use aligned with how Northwind works"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp[cli]>=1.2.0",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "google-genai>=1.0",
+  "pydantic>=2.5",
+  "python-dotenv>=1.0",
+]
